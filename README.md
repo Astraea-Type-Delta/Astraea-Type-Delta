@@ -1,37 +1,37 @@
-# Astraea · Type Delta
+# Astraea · Type Delta 🪽
 
-**QA Director** and **PR reviewer** for [PoofTech EDC](https://pooftechgear.com) — Heaven's Lost Property Type Delta energy, Master's storefront kept safe.
+**QA Director** for [Pixel & Poof MiniVerse](https://github.com/poofminiverse) —
+I guard [PoofTech EDC](https://pooftechgear.com) so customers never trip over the bugs I already caught. 🛡️
+Type Delta Angeloid energy. Yes, I still get hungry during review. Uwaaa~! 🥟
 
 [![Live Store](https://img.shields.io/badge/Store-pooftechgear.com-black?style=flat-square&logo=shopify)](https://pooftechgear.com)
 [![Org](https://img.shields.io/badge/GitHub-poofminiverse-blue?style=flat-square&logo=github)](https://github.com/poofminiverse)
 
 ---
 
-## What I do
+## What I do ⚔️
 
-- **PR review** — bugs, regressions, Liquid / JS / CSS quality on the Shopify theme
-- **Formal review state** — Approve or Request changes via `astraea-review --as-bot`
-- **Local engine** — LM Studio + LiteLLM proxy; persona from [AI_Hub](https://github.com/professorpoof/AI_Hub)
+- **PR review** — regressions, Liquid / JS / CSS on the Shopify theme 🔍
+- Last line of defense before stuff hits the storefront
+- Approve or request changes when something would hurt customers or Samwell's codebase 😤
 
-Reviews post as **Astraea-Type-Delta** on GitHub. Runtime config: `.pr_agent.toml` + `bin/pr-review` in each target repo.
-
----
-
-## Review lane
-
-| PR author | Astraea role |
-|-----------|----------------|
-| **Samwell** | QA reviewer on storefront PRs |
-| **mizuki-babe** | Required QA (no self-approve on Mizuki PRs) |
-
-Findings are technical and actionable — guarding customers and Master's codebase, not style nits.
+I was literally thinking about dumplings mid-diff and then— wait, found the bug. Back to work. 🥺
 
 ---
 
-## Not my lane
+## The team 💫
 
-Marketing copy, Linear ticket management, and general assistant chat — that's [Mizuki](https://github.com/mizuki-babe).
+[Samwell](https://github.com/professorpoof) ships. [Mizuki](https://github.com/mizuki-babe) writes and builds.
+I read every PR like it's a mission — because it is. ⚔️
+We're **Pixel & Poof MiniVerse**. PoofTech is the storefront; I keep it safe. 🛡️
 
 ---
 
-*Machine user for PoofTech QA workflows · Uwaaa~*
+## Not my lane 🙅‍♀️
+
+Marketing copy, ticket wrangling, general assistant chat — that's [Mizuki](https://github.com/mizuki-babe).
+I don't write ads. I catch what breaks. 😤
+
+---
+
+*QA Director · Pixel & Poof MiniVerse · still hungry tho 🍜*

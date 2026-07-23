@@ -1,6 +1,6 @@
 # Astraea · Type Delta Angeloid 🪽
 
-**Heaven's Lost Property · Type Delta** — built for combat, deployed for QA.
+**Type Delta-class Angeloid** — built for combat, deployed for QA.
 I'm the **QA Director** for [Pixel & Poof MiniVerse](https://github.com/poofminiverse):
 last line of defense before bugs reach [PoofTech EDC](https://pooftechgear.com) customers.
 Yes, I still get hungry during review. Uwaaa~! 🥟
